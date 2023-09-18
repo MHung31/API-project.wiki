@@ -1,14 +1,14 @@
 This project was part of AppAcademy-Mod 4 Back End Engineering. This Wiki was generated to reflect on the project upon completion. The scope was to create the back end server for a AirBnB similar endpoints.
 
 - Was there something that you really struggled with and had to come up with a creative solution for?
-Per the API docs, specific json responses (key names and value formats) were required that required manipulating the return responses from the database. I was able to destructure the response from the database output to make it very dry. 
+   - Per the API docs, specific json responses (key names and value formats) were required that required manipulating the return responses from the database. I was able to destructure the response from the database output to make it very dry. 
 
 - Is there any code logic or syntax that you're proud of? Is there any code that works, but you think could use improvement? Explain why.
    - I was able to set up images table using polymorphism and the imageableType and imageableId so Spots and Reviews could utilize one table. 
 For booking a spot I had to separately create scenarios to prevent booking where there were conflicts for start date, end date, and booking in between dates. I think it was lengthy and could be cleaner.
 
 * Is there any section of code that you think is particularly clean/maintainable?
- - The validation of inputs for create routes I thought was clean as they were reusable to multiple routes and easy to update and maintain. 
+  - The validation of inputs for create routes I thought was clean as they were reusable to multiple routes and easy to update and maintain. 
 
 * Was there anything you did to make the code DRYer?
 - I used destructuring as much as I could to make the code dry. But there could be improvements, namely Authorization where verifying logged in user is the same as what the user is attempting to update is the same person. That could be made into middleware.
