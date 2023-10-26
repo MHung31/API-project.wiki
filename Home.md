@@ -6,7 +6,7 @@ List of features needed for the minimum viable product, MVP
 ## [Database Schema](https://github.com/MHung31/API-project/wiki/Database-Schema)
 Schema of the PostgresQL database
 
-## User Stories
+## [User Stories](https://github.com/MHung31/API-project/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
 ## API Routes
