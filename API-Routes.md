@@ -23,8 +23,27 @@
   * DELETE /api/spots/:spotId
 
 ### REVIEWS
-Returns all the reviews written by the current user
-GET /api/reviews/current
-Returns all the reviews that belong to a spot specified by id
-GET /api/spots/:spotId/reviews
-Create and return a new review for a spot specified by id
+* Returns all the reviews written by the current user
+  * GET /api/reviews/current
+* Returns all the reviews that belong to a spot specified by id
+  * GET /api/spots/:spotId/reviews
+* Create and return a new review for a spot specified by id
+  * POST /api/spots/:spotId/reviews
+* Create and return a new image for a review specified by id
+  * POST /api/reviews/:reviewId/images
+* Update and return an existing review
+  * PUT /api/reviews/:reviewId
+* Delete an existing review
+  * DELETE /api/reviews/:reviewId
+
+### BOOKINGS
+* Return all the bookings that the current user has made
+  * GET /api/bookings/current
+* Return all the bookings for a spot specified by id
+  * GET /api/spots/:spotId/bookings
+* Create and return a new booking from a spot specified by id
+  * POST /api/spots/:spotId/bookings
+* Update and return an existing booking
+  * PUT /api/bookings/:bookingId
+* Delete an existing booking
+  * DELETE /api/bookings/:bookingId
