@@ -47,3 +47,22 @@
   * PUT /api/bookings/:bookingId
 * Delete an existing booking
   * DELETE /api/bookings/:bookingId
+
+### IMAGES
+* Delete an existing image for a Spot
+  * DELETE /api/spot-images/:imageId
+* Delete an existing image for a Review
+  * DELETE /api/review-images/:imageId
+
+### Add Query Filters to Get All Spots
+* Return spots filtered by query parameters
+  * GET /api/spots
+* Query Parameters
+  * page: integer, minimum: 1, maximum: 10, default: 1
+  * size: integer, minimum: 1, maximum: 20, default: 20
+  * minLat: decimal, optional
+  * maxLat: decimal, optional
+  * minLng: decimal, optional
+  * maxLng: decimal, optional
+  * minPrice: decimal, optional, minimum: 0
+  * maxPrice: decimal, optional, minimum: 0
