@@ -1,6 +1,6 @@
 # [Welcome to the airbnb wiki!](https://github.com/MHung31/API-project/wiki/Home/_edit)
 
-## MVP List
+## MVP List(https://github.com/MHung31/API-project/wiki/MVP-List)
 List of features needed for the minimum viable product, MVP
 
 ## Database Schema
