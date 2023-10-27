@@ -3,6 +3,9 @@
 ## [MVP List](https://github.com/MHung31/API-project/wiki/MVP-List)
 List of features needed for the minimum viable product, MVP
 
+## [Redux State Outline](https://github.com/MHung31/API-project/wiki/Redux-State-Outline)
+An outline of how the redux store is set up
+
 ## [Database Schema](https://github.com/MHung31/API-project/wiki/Database-Schema)
 Schema of the PostgresQL database
 
