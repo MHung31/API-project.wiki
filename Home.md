@@ -14,6 +14,9 @@ Schema of the PostgresQL database
 ## [User Stories](https://github.com/MHung31/API-project/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
+## [React Components](https://github.com/MHung31/API-project/wiki/React-Components)
+List of react components 
+
 ## [API Routes](https://github.com/MHung31/API-project/wiki/API-Routes)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
