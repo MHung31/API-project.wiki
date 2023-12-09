@@ -1,7 +1,7 @@
 ### New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
-* Users can use a demo log in to use the cart and reviews for the site.
-* Logged in users are directed to the home page to begin exploration.
+* Users can use a demo log in to view spots, create spots, and create comments
+* Logged in users are directed to the home page to view existing spots
 * Users that log out are directed to the home page.
 
 ### Landing Page
